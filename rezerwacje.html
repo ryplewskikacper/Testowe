@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript" src='rezerwacje.js'defer></script>
+    <style type="text/css">
+        #blok1
+        {
+            width:50%;
+            height:300px;
+            margin:auto;
+            text-align: center;
+            background-color: rgb(57, 57, 187);
+        }
+        #blok2
+        {
+            width:50%;
+            height:300px;
+            margin:auto;
+            text-align: center;
+            background-color:violet ;
+        }
+        table
+        {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="blok1">
+
+        <table>
+            <tr>
+                <td><label>Podaj liczbę dorosłych:</label></td>
+                <td><input type="text"id="dorosli"><br></td>
+            </tr>
+            <tr>
+                <td><label>Podaj liczbę dzieci:</label></td>
+                <td><input type="text" id="dzieci"></td>
+            </tr>
+            <tr>
+                <td><label>Podaj liczbę dni:</label></td>
+                <td><input type="text" id="dni" min="2"></td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" id="zgoda">&nbsp;Wyrażam zgodę</td>
+                <td>
+                    <button onclick="oblicz()">Oblicz</button>
+                </td>
+            </tr>
+        </table>
+
+    </div>
+
+    <div id="blok2">
+
+    </div>
+
+</body>
+</html>
